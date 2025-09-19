@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-weight: 300;
+}
+
+#barraMenu {
+    background: #023e8a;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+#barraMenu ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+}
+
+#barraMenu a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+#barraMenu a:hover {
+    color: #90e0ef;
+}
+
+section {
+    padding: 4rem 10%;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: #0077b6;
+}
+
+#Conoceme {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+}
+
+#presentacion {
+    flex: 2;
+}
+
+#cara img {
+    width: 200px;
+    border-radius: 50%;
+    border: 4px solid #0077b6;
+}
+
+#Estudios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    justify-items: center;
+} 
+
+#Estudios h2 {
+    grid-column: 1 / -1;  
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: #0077b6;
+}
+
+#Estudios div {
+    text-align: center;
+}
+
+.diploma {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.diploma:hover {
+    transform: scale(1.05);
+}
+
+#Proyectos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /
+    gap: 2rem;
+    justify-items: center; 
+}
+
+#Proyectos h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: #0077b6;
+}
+
+#Proyectos div {
+    text-align: center;
+}
+
+#Proyectos img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+#Proyectos img:hover {
+    transform: translateY(-5px);
+}
+
+#Proyectos p {
+    margin-top: 0.5rem;
+    color: #555;
+}
+
+footer {
+    background: #023e8a;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+}
+
+footer h2 {
+    margin-bottom: 1rem;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1024px) {
+    #Estudios {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+    #Proyectos {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+@media (max-width: 768px) {
+    #Conoceme {
+        flex-direction: column;
+        text-align: center;
+    }
+    #barraMenu ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    #Estudios {
+        grid-template-columns: 1fr; 
+    }
+    #Proyectos {
+        grid-template-columns: 1fr; 
+    }
+}
